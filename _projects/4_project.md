@@ -1,5 +1,6 @@
 ---
 layout: page
+listed: false
 title: project 4
 description: another without an image
 img:

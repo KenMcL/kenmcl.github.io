@@ -16,7 +16,9 @@ latest_posts:
   enabled: false
 ---
 
-I am a professor of mathematics at Tulane University, where I hold the Evelyn and John G. Phillips Distinguished Chair in Mathematics. I study integrable systems and use the asymptotic analysis of Riemann–Hilbert problems to investigate random matrices and nonlinear waves.
+I am a professor of mathematics at Tulane University, where I hold the Evelyn and John G. Phillips Distinguished Chair in Mathematics.
+
+My research is in “integrability”. We are committed to the discovery of new phenomena in complex nonlinear systems and to providing complete and mathematically precise descriptions of these phenomena, by integrating techniques from across many areas of mathematics.
 
 I grew up in Tucson, Arizona, and earned my B.A. and Ph.D. in mathematics at New York University. Before joining Tulane, I led the mathematics departments at the University of Arizona and Colorado State University.
 

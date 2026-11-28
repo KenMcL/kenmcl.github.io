@@ -1,0 +1,21 @@
+---
+layout: null
+permalink: /cv/
+title: CV
+nav: true
+nav_order: 5
+cv_pdf: /assets/pdf/KMcLaughlinCV.pdf
+---
+
+{% assign cv_url = page.cv_pdf | relative_url %}
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ page.title }}</title>
+    <meta http-equiv="refresh" content="0; url={{ cv_url }}">
+  </head>
+  <body>
+    <p><a href="{{ cv_url }}">Open CV (PDF)</a></p>
+  </body>
+</html>
