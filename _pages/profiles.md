@@ -2,7 +2,7 @@
 layout: profiles
 permalink: /people/
 title: people
-description: Current and former members of my research group
+description: postdoctoral collaborators
 nav: true
 nav_order: 7
 
