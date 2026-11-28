@@ -1,8 +1,7 @@
 ---
 layout: profiles
 permalink: /people/
-title: people
-description: postdoctoral collaborators
+title: postdoctoral collaborators
 nav: true
 nav_order: 7
 
