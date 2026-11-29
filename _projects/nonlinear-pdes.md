@@ -128,7 +128,7 @@ V. E. Zakharov ([*Sov. Phys. JETP* **33** (1971), 538–541](https://jetp.ras.ru
 
 - [The Formation of a Soliton Gas Condensate for the Focusing Nonlinear Schrödinger Equation](https://doi.org/10.1017/jnw.2025.10016) with A. Gkogkou and G. Mazzuca.
 
-  We construct a deterministic sequence of $$N$$-soliton solutions of the focusing NLS equation with $$\mathcal{O}(1)$$ norming constants bounded away from zero. As $$N$$ grows, an elliptic-wave profile already describes a fully formed soliton gas condensate at $$t=0$$ on fixed spatial windows. Its phase depends on $$N$$.
+  We construct a deterministic sequence of $$N$$-soliton solutions of the focusing NLS equation with norming constants bounded away from zero. Rather than first letting $$N \to \infty$$ and then using large-time asymptotics to demonstrate the formation of a soliton gas, we show that a dense gas forms on a fixed space-time window and is described by an elliptic-wave profile. In other words, we establish the formation of a soliton gas directly from the accumulation of a large collection of solitons.
 
 ## Collective Transport
 
